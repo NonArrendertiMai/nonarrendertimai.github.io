@@ -36,6 +36,28 @@
       </categories>
   </entry>
   <entry>
+    <title>随身wifi-本腾UZ801_V3.0</title>
+    <url>/%E9%9A%8F%E8%BA%ABwifi/benteng-uz801/</url>
+    <content><![CDATA[<h1 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h1><p>早听说有一批高通410的随身wifi可以刷机玩，终于是在酷安看到消息，在抖音商城下单白嫖到手<br>硬件到手，剩下的就是查资料、准备软件，以及备好我们的一腔热情了，塔塔开！</p>
+<span id="more"></span>
+
+<h1 id="软件准备"><a href="#软件准备" class="headerlink" title="软件准备"></a>软件准备</h1><ol>
+<li>安卓驱动 vivo9008drivers.exe</li>
+<li>备份软件 MiKo_Pro、QualcommPremiumTool、星海SVIP</li>
+</ol>
+<h1 id="刷机流程"><a href="#刷机流程" class="headerlink" title="刷机流程"></a>刷机流程</h1><ol>
+<li>访问后台：随身wifi插入电脑USB接口，默认后台IP 192.168.1.1(如果和你的路由器IP相同就先禁用本地连接或直接拔网线)，经网友提供信息，后台用户名admin，密码xscmadmin888。</li>
+<li>切换SIM卡：进入 高级设置-&gt;sim卡选项：sim，管理密码xscm888，应用后由esim切换到sim卡槽，插入自己的电话卡测试能否上网。(不使用SIM卡功能可以跳过此步)</li>
+<li>开启ADB：登录后台，随后访问 <a href="http://192.168.1.1/usbdebug.html%E5%8D%B3%E5%8F%AF%E3%80%82">http://192.168.1.1/usbdebug.html即可。</a></li>
+<li>安装安卓驱动：安装vivo9008驱动，包含9008、adb、fastboot驱动集，驱动异常可能导致后续备份中出现连接不到fastboot等问题。</li>
+<li>安装高通驱动：Win10可能需要安装此驱动才可正常备份，Win11自带此驱动，设置中打开更新和安全-&gt;Windows更新-&gt;查看所有可选更新-&gt;驱动程序更新-&gt;安装LeMobile-Other hardware-Android Composite ADB Interface，完成后再次进入驱动程序更新，分别安装Qualcomm Incorporated-Ports、Qualcomm Incorporated-USB、Qualcomm Incorporated–Modem。(没安装高通驱动时，miko和gpt备份时进度条会在随机百分比卡住)</li>
+</ol>
+]]></content>
+      <categories>
+        <category>随身wifi</category>
+      </categories>
+  </entry>
+  <entry>
     <title>太阳尖顶(Sunspire)插件</title>
     <url>/ESO/Sunspire-Addons/</url>
     <content><![CDATA[<h1 id="插件介绍"><a href="#插件介绍" class="headerlink" title="插件介绍"></a>插件介绍</h1><p>太阳尖顶(Sunspire)通常使用插件：</p>
